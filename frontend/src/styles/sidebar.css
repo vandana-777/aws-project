@@ -1,0 +1,47 @@
+.sidebar {
+    width: 240px;
+    height: 100vh;
+    background: rgb(205, 105, 255);
+    color: white;
+    position: fixed;
+    left: 0;
+    top: 0;
+    padding-top: 20px;
+}
+
+.logo {
+    text-align: center;
+    margin-bottom: 30px;
+    font-size: 24px;
+}
+
+.sidebar ul {
+    list-style: none;
+    padding: 0;
+}
+
+.sidebar li {
+    padding: 15px 25px;
+    cursor: pointer;
+    font-size: 18px;
+    transition: 0.3s;
+}
+
+.sidebar li:hover {
+    background: #475569;
+}
+
+.sidebar a {
+    color: white;
+    text-decoration: none;
+    display: block;
+    width: 100%;
+}
+
+.sidebar li:hover {
+    background: #4B5563;
+}
+
+.sidebar a:hover {
+    color: white;
+}
